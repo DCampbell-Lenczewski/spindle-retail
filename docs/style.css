@@ -36,3 +36,5 @@ body { min-height: 100vh; }
 .appicon { border-radius: 22.5%; box-shadow: 0 0 0 0.5px rgba(0,0,0,.15), 0 3px 10px rgba(0,0,0,.18); }
 .feature { display: flow-root; }
 .feature .glyph { float: right; width: 56px; height: 56px; margin: 2px 0 6px 12px; }
+.pro { display: inline-block; vertical-align: 3px; background: #C2410C; color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .4px; border-radius: 5px; padding: 2px 6px; }
+@media (min-width: 560px) { .grid.two { grid-template-columns: repeat(2, 1fr); } }
