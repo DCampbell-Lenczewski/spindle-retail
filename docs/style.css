@@ -38,3 +38,4 @@ body { min-height: 100vh; }
 .feature .glyph { float: right; width: 56px; height: 56px; margin: 2px 0 6px 12px; }
 .pro { display: inline-block; vertical-align: 3px; background: #C2410C; color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .4px; border-radius: 5px; padding: 2px 6px; }
 @media (min-width: 560px) { .grid.two { grid-template-columns: repeat(2, 1fr); } }
+header { position: sticky; top: 0; z-index: 10; }
