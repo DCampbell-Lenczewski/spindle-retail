@@ -111,6 +111,9 @@ def to_product(row, retailer, categories, exclude):
         product["affiliateUrl"] = tracked
     if (price := parse_price(get(row, "price"))) is not None:
         product["price"] = price
+        # A feed's price is today's price: the app shows prices checked in the last few days only.
+        product["priceChecked"] = dt.date.today().isoformat()
+    product["inStock"] = True
     if image := get(row, "image"):
         product["imageUrl"] = image
     if size := SIZE_RE.search(name):
@@ -129,6 +132,7 @@ def build(config, feed_files, previous):
     categories, exclude = config["categories"], config["exclude"]
     cap = config.get("maxPerCategoryPerRetailer", 25)
     products, retailers = [], {}
+    fresh = False  # did any feed work tonight?
 
     for feed in config["feeds"]:
         code = feed["retailer"]
@@ -155,6 +159,7 @@ def build(config, feed_files, previous):
             if not found:
                 raise RuntimeError("feed had no matching products")
             print(f"{code}: {len(found)} products {per_cat}")
+            fresh = True
             products.extend(found)
         except Exception as exc:  # keep yesterday's products for this retailer
             kept = [p for p in previous.get("products", []) if p.get("retailer") == code]
@@ -164,7 +169,8 @@ def build(config, feed_files, previous):
     products.sort(key=lambda p: (p["category"], p["retailer"], p.get("price") or 0))
     return {
         "version": 1,
-        "updated": dt.date.today().isoformat(),
+        # Only moves on when something was really refreshed (check_prices.py also moves it on).
+        "updated": dt.date.today().isoformat() if fresh else previous.get("updated", dt.date.today().isoformat()),
         "affiliate": {"network": "awin", "publisherId": config["publisherId"]},
         "retailers": retailers,
         "products": products,

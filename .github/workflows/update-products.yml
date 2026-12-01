@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write   # to open an issue (you get an email) when prices can't be checked
 
 jobs:
   build:
@@ -24,6 +25,23 @@ jobs:
           BANDQ_FEED_URL: ${{ secrets.BANDQ_FEED_URL }}
           TRAVISPERKINS_FEED_URL: ${{ secrets.TRAVISPERKINS_FEED_URL }}
         run: python feed-builder/build_products.py
+
+      - name: Check each product's price and stock on its own page
+        run: python feed-builder/check_prices.py
+
+      - name: Tell Dan about prices that couldn't be checked
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="Prices that couldn't be checked"
+          NUM=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number --jq '.[0].number')
+          if [ -f check_report.md ]; then
+            if [ -n "$NUM" ]; then gh issue edit "$NUM" --body-file check_report.md
+            else gh issue create --title "$TITLE" --body-file check_report.md; fi
+          elif [ -n "$NUM" ]; then
+            gh issue close "$NUM" --comment "All prices were checked again on $(date -u +%F)."
+          fi
+          rm -f check_report.md
 
       - name: Commit if changed
         run: |

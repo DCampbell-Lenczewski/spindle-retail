@@ -31,7 +31,10 @@
       "packQty": 1,
       "category": "baserail",
       "spindleSize": 41,
-      "material": "Oak"
+      "material": "Oak",
+      "price": 75.0,
+      "inStock": false,
+      "priceChecked": "2026-12-01"
     },
     {
       "id": "tp-172281",
@@ -53,17 +56,22 @@
       "category": "baserail",
       "spindleSize": 41,
       "material": "Pine",
-      "price": 40.0
+      "price": 40.0,
+      "inStock": true,
+      "priceChecked": "2026-12-01"
     },
     {
       "id": "bandq-5060960711878",
-      "name": "Oak Handrail & Base Rail Set for 13mm Metal Balusters - 2.4m",
+      "name": "Cambridge Oak Grooved Handrail & Base Rail Set for 13mm Metal Balusters - 2.4m",
       "retailer": "bandq",
       "url": "https://www.diy.com/departments/black-metal-oak-grooved-handrail-and-base-rail-set-for-metal-balusters-l-2400mm/5060960711878_BQ.prd",
       "packQty": 2,
       "category": "handrail",
       "spindleSize": 13,
-      "material": "Oak"
+      "material": "Oak",
+      "price": 121.0,
+      "inStock": true,
+      "priceChecked": "2026-12-01"
     },
     {
       "id": "bandq-5000473035689",
@@ -74,7 +82,9 @@
       "packQty": 1,
       "category": "handrail",
       "spindleSize": 41,
-      "material": "Oak"
+      "material": "Oak",
+      "inStock": false,
+      "priceChecked": "2026-12-01"
     },
     {
       "id": "tp-172374",
@@ -91,11 +101,13 @@
       "name": "Cheshire Mouldings Pine Handrail for 41mm Spindles - 2.4m",
       "retailer": "wickes",
       "url": "https://www.wickes.co.uk/Cheshire-Mouldings-Pine-Handrail-for-41mm-Spindles---2-4m/p/310227",
-      "price": 45.0,
+      "price": 40.0,
       "packQty": 1,
       "category": "handrail",
       "spindleSize": 41,
-      "material": "Pine"
+      "material": "Pine",
+      "inStock": true,
+      "priceChecked": "2026-12-01"
     },
     {
       "id": "wickes-118381",
@@ -105,29 +117,35 @@
       "packQty": 1,
       "category": "newel",
       "material": "Pine",
-      "price": 40.0
+      "price": 40.0,
+      "inStock": true,
+      "priceChecked": "2026-12-01"
     },
     {
       "id": "bandq-5060960711786",
       "name": "Cambridge Black Metal Square Baluster, Pack of 3 - 1120 x 13mm",
       "retailer": "bandq",
       "url": "https://www.diy.com/departments/cambridge-black-metal-square-stair-and-landing-baluster-pack-of-3-h-1120mm-w-13mm/5060960711786_BQ.prd",
-      "price": 23.0,
+      "price": 18.0,
       "packQty": 3,
       "category": "spindles",
       "spindleSize": 13,
-      "material": "Metal"
+      "material": "Metal",
+      "inStock": true,
+      "priceChecked": "2026-12-01"
     },
     {
       "id": "bandq-5000473059661",
       "name": "Richard Burbidge Elements Metal Baluster, Pack of 3 - 805 x 14mm",
       "retailer": "bandq",
       "url": "https://www.diy.com/departments/elements-contemporary-black-metal-staircase-baluster-h-805mm-w-14mm-pack-of-3/5000473059661_BQ.prd",
-      "price": 29.0,
+      "price": 23.0,
       "packQty": 3,
       "category": "spindles",
       "spindleSize": 14,
-      "material": "Metal"
+      "material": "Metal",
+      "inStock": false,
+      "priceChecked": "2026-12-01"
     },
     {
       "id": "bandq-5055170317637",
@@ -138,7 +156,9 @@
       "packQty": 16,
       "category": "spindles",
       "spindleSize": 41,
-      "material": "Pine"
+      "material": "Pine",
+      "inStock": true,
+      "priceChecked": "2026-12-01"
     },
     {
       "id": "wickes-310230",
@@ -149,7 +169,9 @@
       "packQty": 1,
       "category": "spindles",
       "spindleSize": 41,
-      "material": "Pine"
+      "material": "Pine",
+      "inStock": true,
+      "priceChecked": "2026-12-01"
     },
     {
       "id": "wickes-120178",
@@ -160,18 +182,22 @@
       "category": "spindles",
       "spindleSize": 41,
       "material": "Hemlock",
-      "price": 5.5
+      "price": 5.5,
+      "inStock": true,
+      "priceChecked": "2026-12-01"
     },
     {
       "id": "wickes-310229",
       "name": "Cheshire Mouldings Pine Twisted Spindle - 41 x 895mm",
       "retailer": "wickes",
       "url": "https://www.wickes.co.uk/Cheshire-Mouldings-Pine-Twisted-Spindle---41-x-895mm/p/310229",
-      "price": 9.0,
+      "price": 7.5,
       "packQty": 1,
       "category": "spindles",
       "spindleSize": 41,
-      "material": "Pine"
+      "material": "Pine",
+      "inStock": true,
+      "priceChecked": "2026-12-01"
     }
   ]
 }
