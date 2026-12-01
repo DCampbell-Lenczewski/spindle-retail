@@ -183,7 +183,7 @@
       "spindleSize": 41,
       "material": "Hemlock",
       "price": 5.5,
-      "inStock": true,
+      "inStock": false,
       "priceChecked": "2026-12-01"
     },
     {
