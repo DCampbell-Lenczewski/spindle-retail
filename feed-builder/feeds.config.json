@@ -21,21 +21,24 @@
       "name": "Travis Perkins",
       "awinMerchantId": "16300",
       "urlEnv": "TRAVISPERKINS_FEED_URL",
-      "searchUrl": "https://www.travisperkins.co.uk/search?text={q}"
+      "searchUrl": "https://www.travisperkins.co.uk/search?text={q}",
+      "searchOnly": true
     },
     {
       "retailer": "homebase",
       "name": "Homebase",
       "awinMerchantId": "",
       "urlEnv": "HOMEBASE_FEED_URL",
-      "searchUrl": ""
+      "searchUrl": "https://www.homebase.co.uk/en-uk/search?q={q}",
+      "searchOnly": true
     },
     {
       "retailer": "jewson",
       "name": "Jewson",
       "awinMerchantId": "",
       "urlEnv": "JEWSON_FEED_URL",
-      "searchUrl": ""
+      "searchUrl": "https://www.jewson.co.uk/search?text={q}",
+      "searchOnly": true
     },
     {
       "retailer": "blueprint",

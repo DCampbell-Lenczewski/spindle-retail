@@ -19,17 +19,20 @@
     "travisperkins": {
       "name": "Travis Perkins",
       "awinMerchantId": "16300",
-      "searchUrl": "https://www.travisperkins.co.uk/search?text={q}"
+      "searchUrl": "https://www.travisperkins.co.uk/search?text={q}",
+      "searchOnly": true
     },
     "homebase": {
       "name": "Homebase",
       "awinMerchantId": "",
-      "searchUrl": ""
+      "searchUrl": "https://www.homebase.co.uk/en-uk/search?q={q}",
+      "searchOnly": true
     },
     "jewson": {
       "name": "Jewson",
       "awinMerchantId": "",
-      "searchUrl": ""
+      "searchUrl": "https://www.jewson.co.uk/search?text={q}",
+      "searchOnly": true
     },
     "blueprint": {
       "name": "Blueprint Joinery",
@@ -54,19 +57,6 @@
       "material": "Oak",
       "price": 75.0,
       "inStock": false,
-      "priceChecked": "2026-12-01"
-    },
-    {
-      "id": "jewson-B1401113",
-      "name": "Richard Burbidge Pine Baserail for 41mm Spindles - 3.6m",
-      "retailer": "jewson",
-      "url": "https://www.jewson.co.uk/p/richard-burbidge-pine-baserail-3600-x-62-x-28mm-for-41mm-spindles-B1401113",
-      "category": "baserail",
-      "packQty": 1,
-      "spindleSize": 41,
-      "material": "Pine",
-      "price": 48.29,
-      "inStock": true,
       "priceChecked": "2026-12-01"
     },
     {
@@ -182,8 +172,7 @@
       "packQty": 1,
       "spindleSize": 41,
       "material": "Pine",
-      "inStock": false,
-      "priceChecked": "2026-12-01"
+      "inStock": true
     },
     {
       "id": "blueprint-twist41p",
@@ -195,8 +184,7 @@
       "packQty": 1,
       "spindleSize": 41,
       "material": "Pine",
-      "inStock": false,
-      "priceChecked": "2026-12-01"
+      "inStock": true
     },
     {
       "id": "doorstore-pine-std-41",
@@ -205,64 +193,6 @@
       "url": "https://doorstore.co.uk/pine-standard-spindle",
       "category": "spindles",
       "price": 3.59,
-      "packQty": 1,
-      "spindleSize": 41,
-      "material": "Pine",
-      "inStock": true,
-      "priceChecked": "2026-12-01"
-    },
-    {
-      "id": "homebase-0663742",
-      "name": "Blueprint Joinery Pine Square Spindle, Trade Box of 16 - 900 x 41mm",
-      "retailer": "homebase",
-      "url": "https://www.homebase.co.uk/en-uk/blueprint-joinery-cambridge-pine-square-stair-spindle-trade-box-900-x-41mm-16-pack/p/0663742",
-      "category": "spindles",
-      "packQty": 16,
-      "spindleSize": 41,
-      "material": "Pine"
-    },
-    {
-      "id": "homebase-0663743",
-      "name": "Blueprint Joinery Pine Stop Chamfered Spindle, Trade Box of 16 - 900 x 41mm",
-      "retailer": "homebase",
-      "url": "https://www.homebase.co.uk/en-uk/blueprint-joinery-cambridge-pine-stop-chamfered-stair-spindle-trade-box-900-x-41mm-16-pack/p/0663743",
-      "category": "spindles",
-      "price": 47.0,
-      "packQty": 16,
-      "spindleSize": 41,
-      "material": "Pine"
-    },
-    {
-      "id": "homebase-0663745",
-      "name": "Blueprint Joinery Pine Colonial Spindle, Trade Box of 16 - 900 x 41mm",
-      "retailer": "homebase",
-      "url": "https://www.homebase.co.uk/en-uk/blueprint-joinery-cambridge-pine-colonial-stair-spindle-trade-box-900-x-41mm-16-pack/p/0663745",
-      "category": "spindles",
-      "price": 52.0,
-      "packQty": 16,
-      "spindleSize": 41,
-      "material": "Pine"
-    },
-    {
-      "id": "jewson-FURSP202",
-      "name": "Richard Burbidge Pine Colonial Spindle - 900 x 41mm",
-      "retailer": "jewson",
-      "url": "https://www.jewson.co.uk/p/richard-burbidge-spindle-colonial-pine-900-x-41-x-41mm-natural-FURSP202",
-      "category": "spindles",
-      "price": 5.3,
-      "packQty": 1,
-      "spindleSize": 41,
-      "material": "Pine",
-      "inStock": true,
-      "priceChecked": "2026-12-01"
-    },
-    {
-      "id": "jewson-JBSC10PU",
-      "name": "Richard Burbidge Pine Stop Chamfered Spindle - 900 x 41mm",
-      "retailer": "jewson",
-      "url": "https://www.jewson.co.uk/p/richard-burbidge-pine-stop-chamfered-baluster-900-x-41-x-41mm-JBSC10PU",
-      "category": "spindles",
-      "price": 13.25,
       "packQty": 1,
       "spindleSize": 41,
       "material": "Pine",

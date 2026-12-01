@@ -85,6 +85,7 @@ def _num(v):
 def read_page(text):
     """Returns {"price": float|None, "inStock": bool|None} from a product page's HTML."""
     price, stock = None, None
+    prices, stocks = set(), []
     # 1. JSON-LD Product / Offer
     for block in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', text, re.S | re.I):
         try:
@@ -101,12 +102,21 @@ def read_page(text):
                 cur = (o.get("priceCurrency") or "GBP").upper()
                 if cur != "GBP":
                     continue
+                if o.get("lowPrice") and o.get("highPrice") and _num(o["lowPrice"]) != _num(o["highPrice"]):
+                    prices.add(-1.0)  # a price range (options at different prices): can't tell which
                 p = _num(o.get("price") or o.get("lowPrice") or (o.get("priceSpecification") or {}).get("price"))
-                if p is not None and price is None:
-                    price = p
+                if p is not None:
+                    prices.add(p)
                 av = str(o.get("availability") or "")
                 if av:
-                    stock = not re.search(r"OutOfStock|SoldOut|Discontinued", av, re.I)
+                    stocks.append(not re.search(r"OutOfStock|SoldOut|Discontinued", av, re.I))
+    # Pages with options (e.g. pine or oak) carry several prices: too risky to pick one, so treat as unreadable.
+    if len(prices) == 1:
+        price = prices.pop()
+    elif len(prices) > 1:
+        return {"price": None, "inStock": None}
+    if stocks:
+        stock = any(stocks)  # in stock if any option is
     # 2. Microdata / meta tags
     if price is None:
         m = (re.search(r'itemprop=["\']price["\'][^>]*content=["\']([\d.,]+)', text)

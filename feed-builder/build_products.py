@@ -137,6 +137,8 @@ def build(config, feed_files, previous):
     for feed in config["feeds"]:
         code = feed["retailer"]
         retailers[code] = {"name": feed["name"], "awinMerchantId": feed.get("awinMerchantId", ""), "searchUrl": feed.get("searchUrl", "")}
+        if feed.get("searchOnly"):
+            retailers[code]["searchOnly"] = True  # pages can't be read: the app offers a search on their site instead
 
         try:
             if code in feed_files:
