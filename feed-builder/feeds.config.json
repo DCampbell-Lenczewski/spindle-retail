@@ -29,7 +29,7 @@
       "name": "Homebase",
       "awinMerchantId": "",
       "urlEnv": "HOMEBASE_FEED_URL",
-      "searchUrl": "",
+      "searchUrl": "https://www.homebase.co.uk/en-uk/search?text={q}",
       "searchOnly": true
     },
     {
