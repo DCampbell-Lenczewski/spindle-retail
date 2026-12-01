@@ -118,6 +118,15 @@ def read_page(text):
         m = re.search(r'itemprop=["\']availability["\'][^>]*(?:content|href)=["\']([^"\']+)', text)
         if m:
             stock = not re.search(r"OutOfStock|SoldOut|Discontinued", m.group(1), re.I)
+    # Merchants often mark up the ex-VAT price but show the inc-VAT one to the public (e.g. "£10.79 inc VAT"
+    # beside 8.99). Use the inc-VAT figure when it's on the page and matches price + 20% VAT.
+    if price is not None:
+        plain = re.sub(r"<[^>]+>", " ", text)
+        for m in re.finditer(r"£\s*([\d,]+\.\d{2})\s*(?:inc\.?|incl\.?|including)\s*VAT", plain, re.I):
+            inc = _num(m.group(1))
+            if inc is not None and abs(inc - round(price * 1.2, 2)) <= 0.02:
+                price = inc
+                break
     # 3. Plain "out of stock" wording on the page beats a missing or stale markup flag.
     # (Scripts and styles are removed first: shop code often contains these words for every product.)
     visible = re.sub(r"<(script|style|template|noscript)[^>]*>.*?</\1>", " ", text, flags=re.S | re.I)

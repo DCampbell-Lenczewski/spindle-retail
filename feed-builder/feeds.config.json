@@ -22,6 +22,34 @@
       "awinMerchantId": "16300",
       "urlEnv": "TRAVISPERKINS_FEED_URL",
       "searchUrl": "https://www.travisperkins.co.uk/search?text={q}"
+    },
+    {
+      "retailer": "homebase",
+      "name": "Homebase",
+      "awinMerchantId": "",
+      "urlEnv": "HOMEBASE_FEED_URL",
+      "searchUrl": ""
+    },
+    {
+      "retailer": "jewson",
+      "name": "Jewson",
+      "awinMerchantId": "",
+      "urlEnv": "JEWSON_FEED_URL",
+      "searchUrl": ""
+    },
+    {
+      "retailer": "blueprint",
+      "name": "Blueprint Joinery",
+      "awinMerchantId": "",
+      "urlEnv": "BLUEPRINT_FEED_URL",
+      "searchUrl": ""
+    },
+    {
+      "retailer": "doorstore",
+      "name": "Door Store",
+      "awinMerchantId": "",
+      "urlEnv": "DOORSTORE_FEED_URL",
+      "searchUrl": ""
     }
   ],
   "categories": {
