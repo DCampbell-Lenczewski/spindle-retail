@@ -25,7 +25,7 @@
     "homebase": {
       "name": "Homebase",
       "awinMerchantId": "",
-      "searchUrl": "https://www.homebase.co.uk/en-uk/search?q={q}",
+      "searchUrl": "",
       "searchOnly": true
     },
     "jewson": {
