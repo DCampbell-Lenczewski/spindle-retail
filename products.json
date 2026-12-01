@@ -37,17 +37,6 @@
       "priceChecked": "2026-12-01"
     },
     {
-      "id": "tp-172281",
-      "name": "Flair Stairs Bamboo Pear Baserail 41mm Groove 4.2m Light",
-      "retailer": "travisperkins",
-      "url": "https://www.travisperkins.co.uk/stair-accessories/flair-stairs-bamboo-pear-baserail-41mm-groove-4-2m-light/p/172281",
-      "price": 61.42,
-      "packQty": 1,
-      "category": "baserail",
-      "spindleSize": 41,
-      "material": "Bamboo"
-    },
-    {
       "id": "wickes-310228",
       "name": "Cheshire Mouldings Pine Baserail for 41mm Spindles - 2.4m",
       "retailer": "wickes",
@@ -85,16 +74,6 @@
       "material": "Oak",
       "inStock": false,
       "priceChecked": "2026-12-01"
-    },
-    {
-      "id": "tp-172374",
-      "name": "Flair Stairs Bamboo Deep Traditional Handrail 41mm Groove 2.4m Light",
-      "retailer": "travisperkins",
-      "url": "https://www.travisperkins.co.uk/stair-accessories/flair-stairs-bamboo-deep-traditional-handrail-41mm-groove-2-4m-light/p/172374",
-      "packQty": 1,
-      "category": "handrail",
-      "spindleSize": 41,
-      "material": "Bamboo"
     },
     {
       "id": "wickes-310227",
