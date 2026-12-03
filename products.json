@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "affiliate": {
     "network": "awin",
     "publisherId": "YOUR_AWIN_PUBLISHER_ID"
@@ -57,7 +57,7 @@
       "material": "Oak",
       "price": 75.0,
       "inStock": false,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "wickes-310228",
@@ -68,9 +68,9 @@
       "category": "baserail",
       "spindleSize": 41,
       "material": "Pine",
-      "price": 40.0,
+      "price": 45.0,
       "inStock": true,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "bandq-5060960711878",
@@ -96,20 +96,20 @@
       "spindleSize": 41,
       "material": "Oak",
       "inStock": false,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "wickes-310227",
       "name": "Cheshire Mouldings Pine Handrail for 41mm Spindles - 2.4m",
       "retailer": "wickes",
       "url": "https://www.wickes.co.uk/Cheshire-Mouldings-Pine-Handrail-for-41mm-Spindles---2-4m/p/310227",
-      "price": 40.0,
+      "price": 45.0,
       "packQty": 1,
       "category": "handrail",
       "spindleSize": 41,
       "material": "Pine",
       "inStock": true,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "wickes-118381",
@@ -121,7 +121,7 @@
       "material": "Pine",
       "price": 40.0,
       "inStock": true,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "bandq-5060960711786",
@@ -134,7 +134,7 @@
       "spindleSize": 13,
       "material": "Metal",
       "inStock": true,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "bandq-5000473059661",
@@ -160,7 +160,7 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": true,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "blueprint-CLF90041P",
@@ -173,7 +173,7 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": false,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "blueprint-twist41p",
@@ -186,7 +186,7 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": false,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "doorstore-pine-std-41",
@@ -199,20 +199,20 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": true,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "wickes-310230",
       "name": "Cheshire Mouldings Pine Blank Spindle - 41 x 895mm",
       "retailer": "wickes",
       "url": "https://www.wickes.co.uk/Cheshire-Mouldings-Pine-Blank-Spindle---41-x-895mm/p/310230",
-      "price": 3.5,
+      "price": 4.5,
       "packQty": 1,
       "category": "spindles",
       "spindleSize": 41,
       "material": "Pine",
       "inStock": true,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "wickes-120178",
@@ -225,20 +225,20 @@
       "material": "Hemlock",
       "price": 5.5,
       "inStock": false,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     },
     {
       "id": "wickes-310229",
       "name": "Cheshire Mouldings Pine Twisted Spindle - 41 x 895mm",
       "retailer": "wickes",
       "url": "https://www.wickes.co.uk/Cheshire-Mouldings-Pine-Twisted-Spindle---41-x-895mm/p/310229",
-      "price": 7.5,
+      "price": 9.0,
       "packQty": 1,
       "category": "spindles",
       "spindleSize": 41,
       "material": "Pine",
       "inStock": true,
-      "priceChecked": "2026-12-02"
+      "priceChecked": "2026-12-03"
     }
   ]
 }
