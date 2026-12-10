@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "affiliate": {
     "network": "awin",
     "publisherId": "YOUR_AWIN_PUBLISHER_ID"
@@ -57,7 +57,7 @@
       "material": "Oak",
       "price": 75.0,
       "inStock": false,
-      "priceChecked": "2026-12-09"
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "wickes-310228",
@@ -69,8 +69,8 @@
       "spindleSize": 41,
       "material": "Pine",
       "price": 45.0,
-      "inStock": true,
-      "priceChecked": "2026-12-09"
+      "inStock": false,
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "bandq-5060960711878",
@@ -96,7 +96,7 @@
       "spindleSize": 41,
       "material": "Oak",
       "inStock": false,
-      "priceChecked": "2026-12-09"
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "wickes-310227",
@@ -108,8 +108,8 @@
       "category": "handrail",
       "spindleSize": 41,
       "material": "Pine",
-      "inStock": true,
-      "priceChecked": "2026-12-09"
+      "inStock": false,
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "wickes-118381",
@@ -120,8 +120,8 @@
       "category": "newel",
       "material": "Pine",
       "price": 40.0,
-      "inStock": true,
-      "priceChecked": "2026-12-09"
+      "inStock": false,
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "bandq-5060960711786",
@@ -134,7 +134,7 @@
       "spindleSize": 13,
       "material": "Metal",
       "inStock": true,
-      "priceChecked": "2026-12-09"
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "bandq-5000473059661",
@@ -160,7 +160,7 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": true,
-      "priceChecked": "2026-12-09"
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "blueprint-CLF90041P",
@@ -173,7 +173,7 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": false,
-      "priceChecked": "2026-12-09"
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "blueprint-twist41p",
@@ -186,7 +186,7 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": false,
-      "priceChecked": "2026-12-09"
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "doorstore-pine-std-41",
@@ -199,7 +199,7 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": true,
-      "priceChecked": "2026-12-09"
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "wickes-310230",
@@ -211,8 +211,8 @@
       "category": "spindles",
       "spindleSize": 41,
       "material": "Pine",
-      "inStock": true,
-      "priceChecked": "2026-12-09"
+      "inStock": false,
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "wickes-120178",
@@ -225,7 +225,7 @@
       "material": "Hemlock",
       "price": 5.5,
       "inStock": false,
-      "priceChecked": "2026-12-09"
+      "priceChecked": "2026-12-10"
     },
     {
       "id": "wickes-310229",
@@ -237,8 +237,8 @@
       "category": "spindles",
       "spindleSize": 41,
       "material": "Pine",
-      "inStock": true,
-      "priceChecked": "2026-12-09"
+      "inStock": false,
+      "priceChecked": "2026-12-10"
     }
   ]
 }
