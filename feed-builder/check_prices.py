@@ -10,7 +10,11 @@ Safety rules, so a customer never sees a wrong price:
   * If a page can't be read (blocked, changed layout, network error), nothing about it is changed. Its
     "priceChecked" date then ages, and the app stops showing a price older than a few days
     ("See price on Wickes" instead). It never guesses.
-  * Pages that say the product is out of stock set "inStock": false; the app hides those.
+  * Pages that say the product is out of stock set "inStock": false; the app still lists those, marked
+    "Out of stock", as shoppers can still find them (and they often come back).
+  * Only products that can't be found set "found": false, which the app hides: the page answers "not found"
+    (404 / 410), or it won't load while other pages from the same shop do. If no page from a shop loads,
+    the check itself is being blocked (Wickes blocks GitHub's servers), so nothing is hidden.
   * Products still unchecked after STALE_DAYS are written to check_report.md, which the workflow turns
     into a GitHub issue (you get an email), so a blocked shop gets noticed.
 
@@ -145,24 +149,36 @@ def read_page(text):
     return {"price": price, "inStock": stock}
 
 
+class LoadError(Exception):
+    """The page didn't load at all (timeout, refused, blocked, server error)."""
+
+
 def check(products, pages=None, today=None):
     today = today or dt.date.today()
     ok, failed = 0, []
+    loaded = {}      # shop -> True once any of its pages has loaded
+    no_load = []     # products whose page didn't load
     for p in products:
+        shop = p.get("retailer", "")
         try:
             if pages is not None:
                 if p["id"] not in pages:
                     continue
                 status, text = 200, Path(pages[p["id"]]).read_text()
             else:
-                status, text = fetch(p["url"])
-                time.sleep(2)  # be gentle with the shops
+                try:
+                    status, text = fetch(p["url"])
+                except Exception as exc:
+                    raise LoadError(f"page didn't load: {exc}") from exc
+                finally:
+                    time.sleep(2)  # be gentle with the shops
+            loaded[shop] = True
             if status in (404, 410):
-                # Not hidden: shops sometimes answer "not found" to the nightly check while the page is fine for
-                # shoppers (Wickes from 10 Dec 2026 hid every product). It counts as a failed check instead: left as
-                # it was, its price is hidden once stale, and it's listed in the report. If a page really has gone,
-                # the app opens a search on that shop instead.
-                raise RuntimeError(f"page not found ({status}) - check it by hand")
+                p["found"] = False  # the shop says the page doesn't exist: hide it
+                failed.append(p)
+                print(f"GONE {p['id']}: page not found ({status}), hidden", file=sys.stderr)
+                continue
+            p["found"] = True
             got = read_page(text)
             if got["price"] is None:
                 raise RuntimeError("no price found on the page")
@@ -172,9 +188,19 @@ def check(products, pages=None, today=None):
             p["priceChecked"] = today.isoformat()
             ok += 1
             print(f"ok   {p['id']}: £{got['price']:.2f} {'in stock' if p.get('inStock', True) else 'OUT OF STOCK'}")
-        except Exception as exc:  # leave this product exactly as it was
+        except LoadError as exc:
+            no_load.append(p)
             failed.append(p)
             print(f"FAIL {p['id']}: {exc}", file=sys.stderr)
+        except Exception as exc:  # loaded but couldn't be read: leave it exactly as it was
+            failed.append(p)
+            print(f"FAIL {p['id']}: {exc}", file=sys.stderr)
+    # A page that won't load while the same shop's other pages do has gone; if none of a shop's pages loaded,
+    # it's the check that's blocked, so those products stay as they were.
+    for p in no_load:
+        if loaded.get(p.get("retailer", "")):
+            p["found"] = False
+            print(f"GONE {p['id']}: won't load though other pages from the shop do, hidden", file=sys.stderr)
     return ok, failed
 
 
@@ -209,7 +235,8 @@ def main():
                  "(it shows \"See price on the shop\") until they're checked again.", "",
                  "| Product | Shop | Last checked |", "|---|---|---|"]
         for p, age in old:
-            lines.append(f"| [{p['name']}]({p['url']}) | {p['retailer']} | "
+            gone = " (hidden: page not found)" if p.get("found") is False else ""
+            lines.append(f"| [{p['name']}]({p['url']}){gone} | {p['retailer']} | "
                          f"{p.get('priceChecked') or 'never'}{f' ({age} days ago)' if age is not None else ''} |")
         lines += ["", "To fix by hand: open the page, then edit `price`, `inStock` and `priceChecked` (today's "
                   "date) for that product in products.json."]
