@@ -158,10 +158,11 @@ def check(products, pages=None, today=None):
                 status, text = fetch(p["url"])
                 time.sleep(2)  # be gentle with the shops
             if status in (404, 410):
-                p["inStock"] = False  # page gone: hide it (the app also falls back to a shop search)
-                p["priceChecked"] = today.isoformat()
-                ok += 1
-                continue
+                # Not hidden: shops sometimes answer "not found" to the nightly check while the page is fine for
+                # shoppers (Wickes from 10 Dec 2026 hid every product). It counts as a failed check instead: left as
+                # it was, its price is hidden once stale, and it's listed in the report. If a page really has gone,
+                # the app opens a search on that shop instead.
+                raise RuntimeError(f"page not found ({status}) - check it by hand")
             got = read_page(text)
             if got["price"] is None:
                 raise RuntimeError("no price found on the page")

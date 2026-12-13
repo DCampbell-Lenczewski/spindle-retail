@@ -69,8 +69,8 @@
       "spindleSize": 41,
       "material": "Pine",
       "price": 45.0,
-      "inStock": false,
-      "priceChecked": "2026-12-13"
+      "inStock": true,
+      "priceChecked": "2026-12-09"
     },
     {
       "id": "bandq-5060960711878",
@@ -108,8 +108,8 @@
       "category": "handrail",
       "spindleSize": 41,
       "material": "Pine",
-      "inStock": false,
-      "priceChecked": "2026-12-13"
+      "inStock": true,
+      "priceChecked": "2026-12-09"
     },
     {
       "id": "wickes-118381",
@@ -120,8 +120,8 @@
       "category": "newel",
       "material": "Pine",
       "price": 40.0,
-      "inStock": false,
-      "priceChecked": "2026-12-13"
+      "inStock": true,
+      "priceChecked": "2026-12-09"
     },
     {
       "id": "bandq-5060960711786",
@@ -211,8 +211,8 @@
       "category": "spindles",
       "spindleSize": 41,
       "material": "Pine",
-      "inStock": false,
-      "priceChecked": "2026-12-13"
+      "inStock": true,
+      "priceChecked": "2026-12-09"
     },
     {
       "id": "wickes-120178",
@@ -237,8 +237,8 @@
       "category": "spindles",
       "spindleSize": 41,
       "material": "Pine",
-      "inStock": false,
-      "priceChecked": "2026-12-13"
+      "inStock": true,
+      "priceChecked": "2026-12-09"
     }
   ]
 }
