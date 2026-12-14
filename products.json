@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "affiliate": {
     "network": "awin",
     "publisherId": "YOUR_AWIN_PUBLISHER_ID"
@@ -57,7 +57,8 @@
       "material": "Oak",
       "price": 75.0,
       "inStock": false,
-      "priceChecked": "2026-12-13"
+      "priceChecked": "2026-12-14",
+      "found": true
     },
     {
       "id": "wickes-310228",
@@ -83,7 +84,8 @@
       "material": "Oak",
       "price": 121.0,
       "inStock": true,
-      "priceChecked": "2026-12-01"
+      "priceChecked": "2026-12-01",
+      "found": true
     },
     {
       "id": "bandq-5000473035689",
@@ -96,7 +98,8 @@
       "spindleSize": 41,
       "material": "Oak",
       "inStock": false,
-      "priceChecked": "2026-12-13"
+      "priceChecked": "2026-12-14",
+      "found": true
     },
     {
       "id": "wickes-310227",
@@ -134,7 +137,8 @@
       "spindleSize": 13,
       "material": "Metal",
       "inStock": true,
-      "priceChecked": "2026-12-13"
+      "priceChecked": "2026-12-14",
+      "found": true
     },
     {
       "id": "bandq-5000473059661",
@@ -147,7 +151,8 @@
       "spindleSize": 14,
       "material": "Metal",
       "inStock": false,
-      "priceChecked": "2026-12-01"
+      "priceChecked": "2026-12-01",
+      "found": true
     },
     {
       "id": "bandq-5055170317637",
@@ -160,7 +165,8 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": true,
-      "priceChecked": "2026-12-13"
+      "priceChecked": "2026-12-14",
+      "found": true
     },
     {
       "id": "blueprint-CLF90041P",
@@ -173,7 +179,8 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": false,
-      "priceChecked": "2026-12-13"
+      "priceChecked": "2026-12-13",
+      "found": false
     },
     {
       "id": "blueprint-twist41p",
@@ -186,7 +193,8 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": false,
-      "priceChecked": "2026-12-13"
+      "priceChecked": "2026-12-13",
+      "found": false
     },
     {
       "id": "doorstore-pine-std-41",
@@ -199,7 +207,8 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": true,
-      "priceChecked": "2026-12-13"
+      "priceChecked": "2026-12-14",
+      "found": true
     },
     {
       "id": "wickes-310230",
