@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "affiliate": {
     "network": "awin",
     "publisherId": "YOUR_AWIN_PUBLISHER_ID"
@@ -57,7 +57,7 @@
       "material": "Oak",
       "price": 75.0,
       "inStock": false,
-      "priceChecked": "2026-12-17",
+      "priceChecked": "2026-12-18",
       "found": true
     },
     {
@@ -98,7 +98,7 @@
       "spindleSize": 41,
       "material": "Oak",
       "inStock": false,
-      "priceChecked": "2026-12-17",
+      "priceChecked": "2026-12-18",
       "found": true
     },
     {
@@ -137,7 +137,7 @@
       "spindleSize": 13,
       "material": "Metal",
       "inStock": true,
-      "priceChecked": "2026-12-17",
+      "priceChecked": "2026-12-18",
       "found": true
     },
     {
@@ -165,7 +165,7 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": true,
-      "priceChecked": "2026-12-17",
+      "priceChecked": "2026-12-18",
       "found": true
     },
     {
@@ -207,7 +207,7 @@
       "spindleSize": 41,
       "material": "Pine",
       "inStock": true,
-      "priceChecked": "2026-12-17",
+      "priceChecked": "2026-12-18",
       "found": true
     },
     {
